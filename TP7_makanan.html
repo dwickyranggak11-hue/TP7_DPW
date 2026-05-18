@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Makanan Favorit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color: rgb(97, 90, 90);">
+    <nav class="navbar navbar-expand-sm bg-warning navbar-dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="index.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="TP7_makanan.html">Makanan Fav</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="TP7_kampus.html">My Kampus</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="TP7_form.html">Contact Form</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container text-center mt-4">
+        <h1 class="text-warning">Makanan Favorit Saya</h1>
+        <p class="text-light">Beberapa makanan favorit yang paling saya suka</p>
+    </div>
+    <div class="container mt-4 mb-5">
+        <div id="carouselMakanan" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselMakanan" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselMakanan" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselMakanan" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carouselMakanan" data-bs-slide-to="3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active text-center">
+                    <img src="https://marketplace.canva.com/eUy8A/MAHDOreUy8A/1/tl/canva-mie-ayam-or-chicken-noodles-delicious-indonesian-food-MAHDOreUy8A.jpg" class="rounded" width="500" height="500">
+                    <div class="carousel-caption">
+                        <h3>Mi Ayam</h3>
+                    </div>
+                </div>
+                <div class="carousel-item text-center">
+                    <img src="https://cdn.digitaldesa.id/uploads/marketplace/products/dc3193587edd2efac1a8d738b61fe4ec.jpg" class="rounded" width="500" height="500">
+                    <div class="carousel-caption">
+                        <h3>Bakso</h3>
+                    </div>
+                </div>
+                <div class="carousel-item text-center">
+                    <img src="https://nibble-images.b-cdn.net/nibble/original_images/nasi-padang-di-surabaya-jzpqlt-featured.jpg?class=large" class="rounded" width="500" height="500">
+                    <div class="carousel-caption">
+                        <h3>Nasi Padang</h3>
+                    </div>
+                </div>
+                <div class="carousel-item text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmf_HqtloSYNKe1KO_MY4oPXBaFw6zRXxjww&s" class="rounded" width="500" height="500">
+                    <div class="carousel-caption">
+                        <h3>Nasi Goreng</h3>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselMakanan" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselMakanan" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
